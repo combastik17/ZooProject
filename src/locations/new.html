@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru-luna1918">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>Создание записи о локации | Зоопарк "Пингвинчики"</title>
+  <link rel="stylesheet"
+        href="../style.css">
+</head>
+<body>
+  <h1>Создание записи о товаре</h1>
+
+  <div class="wrapper">
+  <form action="/locations/create.php"
+        method="post">
+
+    <label>
+      Наименование:
+      <input type="text"
+             name="name"
+             required>
+    </label>
+
+    <label>
+      Адрес:
+      <input type="text"
+             name="address"
+             required>
+    </label>
+
+    <label>
+      Описание:
+      <input type="text"
+             name="description"
+             required>
+    </label>
+
+    <a href="/locations">Назад</a>
+
+    <button type="submit">Создать</button>
+  </form>
+</div>
+</body>
+</html>

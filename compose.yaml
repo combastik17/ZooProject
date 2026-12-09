@@ -3,8 +3,8 @@ services:
     container_name: project-mysql
     env_file:
       - ./.env
-    # expose:
-    #   - 3306
+    expose:
+      - 3306
     image: mysql:9.5-oraclelinux9
     user: "1000:1000"
     volumes:

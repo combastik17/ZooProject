@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+   font-family: 'Fira Sans', monospace;
+}
+
+input {
+  display: flex;
+  flex-direction: column;
+}
+
+table {
+  border: thin outset black;
+}
+
+td,
+th {
+  border: thin inset black;
+  padding: 5px;
+}
+
+body {
+  margin: 0;
+  background-color: rgb(75, 145, 147);
+}
+
+.header {
+  background-color: rgb(55, 111, 113);
+  border: 1px black solid;
+  width: auto;
+}
+
+button {
+  border-radius: 0px;
+  border: 1px black solid;
+}
+
+h1 {
+  grid-column: 1;
+  text-align: center;
+}
+
+.main_nav li {
+  margin: 10px 0 10px 0;
+}
+
+.main_nav ul {
+  display: flex;
+  flex-direction: column;
+  list-style-type: none;
+  align-items: baseline;
+}
+
+.main_nav button {
+  width: auto;
+  height: 50px;
+  font-size: 20px;
+  background-color: rgb(78, 198, 158);
+}
+
+.main_nav button:hover {
+  background-color: rgb(116, 231, 192);
+}
+
+.wrapper {
+  background-color: rgb(55, 111, 113);
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 100px;
+  padding: 20px;
+  border: 2px rgb(110, 175, 177) solid;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:visited {
+  color: rgb(78, 198, 158);
+}
+
+a:link {
+  color: rgb(78, 198, 158);
+}
+
+a:hover{
+  color: rgb(116, 231, 192);
+}
+
+input {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+label {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.ender {
+  margin-top: 10px;
+}
+
+select {
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
